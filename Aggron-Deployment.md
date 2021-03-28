@@ -9,14 +9,14 @@ occupied_capacity: 62461.0 (CKB)
 ##### Outpoint
 
 ```
-tx_hash: 0x19719e02cfaf0333a978139d8ca766f36f2eac1aa4e7bd29d550594c786d354c
+tx_hash: 0xdca150d24190915cd51e50e6cdb92eb8255af7826795f07738d25c451a87d296
 index: 0
 ```
 
 ##### Script
 
 ```
-code_hash: "0x6ba71d7b19872c489fb627fad59d34478ae180f585bb6699ce2179da87cb8003"
+code_hash: "0xf30fda46fa35efb145be1969f4caf14ef9c718271d23b02182d9378feace5dde"
 hash_type: data
 ```
 
@@ -63,13 +63,13 @@ occupied_capacity: 25597.0 (CKB)
 ##### Outpoint
 
 ```
-tx_hash: 0xb62f95ad44d31fb94eba3708a355a4c1000f6a606a2055597b2050b7e2bda8c7
+tx_hash: 0x7e8bb6931efa1fa544901a5d3197833628c621090f75098ddf7f53b37bbdacb0
 index: 0
 ````
 
 ##### Script
 
 ```
-code_hash: 0x14117f559088695f44087729b616b2afe13b3af1c43a0fc68bba338560e9120d
+code_hash: 0xb26f3701959dc9389867e25c77e0143f5bb1060ad736ad2af9390b053ac89a78
 hash_type: type
 ```
